@@ -1,0 +1,7 @@
+User-agent: Googlebot
+Disallow: /nogooglebot/
+
+User-agent: *
+Allow: /
+
+Sitemap: https://faqe-norvegjeze-pujag0.teleporthq.app/sitemap.xml
